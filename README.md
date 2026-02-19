@@ -387,3 +387,5 @@ Using 1 MCP server (Ctrl+T to view descriptions)
 This project is licensed under the Apache 2.0 License and provided as-is, without warranty or representation for any use or purpose. For details, see the [LICENSE](./LICENSE) file.
 
 <!-- workflow registration touch 20260219T191547Z -->
+
+<!-- api-key review trigger 20260219T192006Z -->
